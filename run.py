@@ -1,5 +1,4 @@
-# testing change
-from app import create_app, db
+# Revenue API feature branchfrom app import create_app, db
 from app.models import Sales
 
 app = create_app()
