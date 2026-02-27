@@ -1,5 +1,4 @@
-# Revenue API feature branchfrom app import create_app, db
-from app.models import Sales
+# Conflict demo branch changefrom app.models import Sales
 
 app = create_app()
 
